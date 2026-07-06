@@ -1,0 +1,12 @@
+appId: com.kdt.pos
+productName: KDT POS
+copyright: Copyright (c) 2026 KDT
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - from: .
+    filter:
+      - package.json
+      - app
+publish: null

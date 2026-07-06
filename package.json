@@ -1,0 +1,35 @@
+{
+  "private": true,
+  "name": "kdt-pos-v2-electron",
+  "description": "KDT POS con Electron, Next.js y Supabase",
+  "version": "1.0.0",
+  "author": "KDT",
+  "type": "module",
+  "main": "app/main.js",
+  "scripts": {
+    "dev": "node ./scripts/dev-electron.cjs --renderer-port 8890",
+    "dev:nextron": "node ./node_modules/nextron/bin/nextron.cjs dev --renderer-port 8890",
+    "dev:next": "next dev -p 8890 renderer",
+    "dev:electron": "electron app/main.js --renderer-port 8890",
+    "electron": "node ./scripts/dev-electron.cjs --renderer-port 8890",
+    "build": "node ./node_modules/nextron/bin/nextron.cjs build",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.0",
+    "@supabase/supabase-js": "^2.110.0",
+    "electron-serve": "^3.0.0",
+    "electron-store": "^11.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.16",
+    "@types/react": "^19.2.14",
+    "electron": "^41.0.3",
+    "electron-builder": "^26.8.1",
+    "next": "^16.2.1",
+    "nextron": "^10.0.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "typescript": "^5.9.3"
+  }
+}
